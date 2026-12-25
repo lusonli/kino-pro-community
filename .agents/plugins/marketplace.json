@@ -1,0 +1,12 @@
+{
+  "name": "kino-pro-community",
+  "interface": {"displayName": "Kino Pro Community"},
+  "plugins": [
+    {
+      "name": "kino-pro-community",
+      "source": {"source": "local", "path": "./plugin"},
+      "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+      "category": "Productivity"
+    }
+  ]
+}
