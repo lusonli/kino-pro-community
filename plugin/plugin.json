@@ -1,0 +1,34 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kino-pro-community",
+  "version": "0.1.0",
+  "description": "Turn a creative brief into a focused video prompt or shot plan with continuity checks.",
+  "author": {"name": "Lusonli Prod"},
+  "license": "MIT",
+  "keywords": ["video", "storyboard", "cinematography", "prompting", "animation", "filmmaking"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Kino Pro Community",
+        "shortDescription": "Plan and refine video prompts",
+        "longDescription": "A lightweight, bilingual filmmaking assistant for creative briefs, shot planning, storyboard structure, reference roles and focused revision. It works with the video model or provider you choose and avoids guessing unsupported technical settings. It creates text plans and prompts, not generated videos. No external accounts, data collection or MCP server are required.",
+        "developerName": "Lusonli Prod",
+        "category": "Productivity",
+        "capabilities": ["Video prompt planning", "Shot design", "Continuity checks", "Storyboard outline"],
+        "defaultPrompt": ["Turn my story idea into a 10-second video prompt.", "Plan a three-shot hand-drawn animation.", "Review a video prompt for continuity problems."],
+        "brandColor": "#991B35",
+        "brandColorDark": "#FF6F91",
+        "composerIcon": "./assets/kino.svg",
+        "logo": "./assets/kino.svg"
+      },
+      "publication": {
+        "translations": {
+          "ru-RU": {
+            "subtitle": "Планирование видеопромптов",
+            "description": "Лёгкий помощник для режиссёрских брифов, видеопромптов, раскадровок и проверки непрерывности. Работает с указанной вами моделью; создаёт текст, но не запускает генерацию видео."
+          }
+        }
+      }
+    }
+  }
+}
