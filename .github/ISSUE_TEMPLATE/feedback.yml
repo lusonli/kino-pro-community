@@ -1,0 +1,37 @@
+name: Creator feedback
+description: Report a workflow issue or share an improvement after trying a scene.
+title: "[Feedback]: "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Kino Pro version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: brief
+    attributes:
+      label: Original brief
+      description: An anonymized example, not confidential client data.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected vs observed result
+      description: What actually happened? Was this a prompt review or a rendered-video review?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Client, model and provider (optional)
+      description: Include version, mode and settings if public and relevant.
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Sharing
+      options:
+        - label: "I removed sensitive data and have permission to share what I posted."
+          required: true
